@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taquería Los Michis - Los Tacos Más Auténticos</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&family=Lilita+One&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="#" class="logo">Taquería Los Michis</a>
+            
+            <div class="mobile-nav-toggle">☰</div>
+
+            <nav>
+                <a href="#inicio">Inicio</a>
+                <a href="#menu">Menú</a>
+                <a href="#blog">Blog</a>
+                <a href="#contacto">Contacto</a>
+                <a href="#menu" class="cta-button">¡Pide Aquí!</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+            <h1>El Sabor del Auténtico Michi</h1>
+            <p>Promoción del Mes: ¡Jueves de 2x1 en Tacos al Pastor!</p>
+            <a href="#menu" class="cta-button">Ver Menú Completo</a>
+        </section>
+
+        <section class="menu-preview container" id="menu">
+            <h2>Los Favoritos del Michi</h2>
+            <div class="menu-grid">
+                
+                <article class="menu-card" data-name="Taco al Pastor" data-price="20.00">
+                    <img src="img/taco-pastor.jpg" alt="Tacos al Pastor">
+                    <div class="menu-card-content">
+                        <h3>Tacos al Pastor</h3>
+                        <p>Nuestra receta secreta con carne adobada, piña, cilantro y cebolla. ¡Un clásico!</p>
+                        <div class="menu-card-footer">
+                            <span class="price">$20.00 c/u</span>
+                            <button class="order-btn">Agregar</button>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="menu-card" data-name="Queso Michi (Fundido)" data-price="120.00">
+                    <img src="img/mujer-del-primer-que-sostiene-el-burrito-con-el-fondo-purpura.jpg" alt="Queso Fundido">
+                    <div class="menu-card-content">
+                        <h3>Queso Michi (Fundido)</h3>
+                        <p>Delicioso queso Oaxaca fundido con chorizo de la casa. Perfecto para compartir.</p>
+                        <div class="menu-card-footer">
+                            <span class="price">$120.00</span>
+                            <button class="order-btn">Agregar</button>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="menu-card" data-name="Agua de Horchata (1L)" data-price="40.00">
+                    <img src="img/delicioso-coctel-sobre-fondo-morado.jpg" alt="Agua de Horchata">
+                    <div class="menu-card-content">
+                        <h3>Agua de Horchata</h3>
+                        <p>Refrescante y 100% natural, hecha con arroz, canela y un toque de vainilla.</p>
+                        <div class="menu-card-footer">
+                            <span class="price">$40.00 (1L)</span>
+                            <button class="order-btn">Agregar</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="order-summary" id="order-summary-section" style="display: none;">
+            <div class="container">
+                <h2>Tu Pedido</h2>
+                <ul id="order-items-list">
+                    </ul>
+                <div class="order-total">
+                    Total: $<span id="order-total">0.00</span>
+                </div>
+                <div class="order-actions">
+                    <button id="clear-order-btn">Limpiar Pedido</button>
+                    <button id="place-order-btn" class="cta-button">Simular Pedido</button>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="testimonials">
+            <div class="container">
+                <h2>Lo que dicen nuestros clientes</h2>
+                <p class="testimonial-quote">"¡Los mejores tacos que he probado en años! El sabor del pastor es auténtico y las salsas pican delicioso. ¡El Michi no falla!"</p>
+                <p class="testimonial-author">- Un Cliente Feliz</p>
+            </div>
+        </section>
+
+        <section class="blog-preview container" id="blog">
+            <h2>Blog Taquero</h2>
+            <div class="menu-grid">
+                <article class="blog-card">
+                    <div class="blog-card-content">
+                        <h3>La Verdadera Historia del Taco al Pastor</h3>
+                        <p>Descubre cómo la migración libanesa transformó la cocina mexicana...</p>
+                        <a href="#">Leer más &raquo;</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-card-content">
+                        <h3>Receta: Prepara nuestra Salsa Verde "Michi"</h3>
+                        <p>Te compartimos los secretos (bueno, no todos) para hacer una salsa taquera...</p>
+                        <a href="#">Leer más &raquo;</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-card-content">
+                        <h3>Evento: ¡Noche de Mariachi en Los Michis!</h3>
+                        <p>Este viernes 30 de Octubre, ven a cenar y disfruta de música en vivo...</p>
+                        <a href="#">Leer más &raquo;</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="container">
+                <h2>¡Únete al Club del Michi!</h2>
+                <p>Recibe promociones exclusivas y noticias de nuestros eventos antes que nadie.</p>
+                <form class="newsletter-form" onsubmit="alert('¡Gracias por suscribirte!'); return false;">
+                    <input type="email" placeholder="Escribe tu correo electrónico" required>
+                    <button type="submit">Suscribirme</button>
+                </form>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer id="contacto">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>Contáctanos</h4>
+                    <ul>
+                        <li>Av. de los Tacos #123, Col. Centro</li>
+                        <li>Teléfono: (55) 1234-5678</li>
+                        <li>Email: hola@losmichis.com</li>
+                        <li>Horarios: L-D de 1:00pm a 2:00am</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#menu">Menú Completo</a></li>
+                        <li><a href="#">Reservas</a></li>
+                        <li><a href="#blog">Blog Taquero</a></li>
+                        <li><a href="#">Preguntas Frecuentes (FAQs)</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Términos y Condiciones</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Política de Cookies</a></li>
+                        <li><a href="#">Libro de Reclamaciones</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#" title="Facebook">FB</a>
+                        <a href="#" title="Instagram">IG</a>
+                        <a href="#" title="TikTok">TK</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                &copy; 2025 Taquería Los Michis. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <button class="chat-toggle" id="chat-toggle-btn">
+        💬
+    </button>
+
+    <div class="chat-popup" id="chat-popup-window">
+        <div class="chat-header">
+            <span>Chat de Soporte "Michi"</span>
+            <button class="close-btn" id="chat-close-btn">&times;</button>
+        </div>
+        
+        <div class="chat-messages" id="chat-messages-area">
+            <div class="msg msg-bot">
+                ¡Miau! 👋 ¡Hola! Soy MichiBot. ¿En que puedo ayudarte hoy?
+            </div>
+        </div>
+        
+        <form class="chat-input-form" id="chat-form">
+            <input type="text" id="chat-input" placeholder="Escribe tu duda aqui..." required>
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+
+
+    <script>
+        
+        // --- INICIALIZACIÓN DE VARIABLES ---
+        let currentOrderTotal = 0.0;
+        const orderItems = new Map(); // Para agrupar items
+
+        // --- REFERENCIAS AL DOM (CHATBOT) ---
+        const chatToggleButton = document.getElementById('chat-toggle-btn');
+        const chatPopupWindow = document.getElementById('chat-popup-window');
+        const chatCloseButton = document.getElementById('chat-close-btn');
+        const chatForm = document.getElementById('chat-form');
+        const chatInput = document.getElementById('chat-input');
+        const chatMessagesArea = document.getElementById('chat-messages-area');
+
+        // --- REFERENCIAS AL DOM (PEDIDOS) ---
+        const orderButtons = document.querySelectorAll('.order-btn');
+        const orderSummarySection = document.getElementById('order-summary-section');
+        const orderItemsList = document.getElementById('order-items-list');
+        const orderTotalSpan = document.getElementById('order-total');
+        const placeOrderButton = document.getElementById('place-order-btn');
+        const clearOrderButton = document.getElementById('clear-order-btn');
+
+
+        // ===================================
+        // --- LÓGICA DEL PEDIDO SENCILLO ---
+        // ===================================
+
+        // Función para actualizar la lista y el total en el HTML
+        function updateOrderDisplay() {
+            // 1. Mostrar la sección de resumen si hay items
+            if (orderItems.size > 0) {
+                orderSummarySection.style.display = 'block';
+            } else {
+                orderSummarySection.style.display = 'none';
+            }
+            
+            // 2. Limpiar la lista actual
+            orderItemsList.innerHTML = '';
+            
+            // 3. Reiniciar el total
+            currentOrderTotal = 0.0;
+            
+            // 4. Volver a dibujar la lista con items agrupados
+            for (const [name, item] of orderItems.entries()) {
+                const li = document.createElement('li');
+                li.innerHTML = `${item.name} <span>(x${item.quantity})</span> <strong>$${(item.price * item.quantity).toFixed(2)}</strong>`;
+                orderItemsList.appendChild(li);
+                
+                // 5. Sumar al total
+                currentOrderTotal += item.price * item.quantity;
+            }
+            
+            // 6. Actualizar el total en el HTML
+            orderTotalSpan.textContent = currentOrderTotal.toFixed(2);
+        }
+
+        // Función para manejar el clic en "Agregar"
+        function handleOrderClick(event) {
+            const card = event.target.closest('.menu-card');
+            const name = card.dataset.name;
+            const price = parseFloat(card.dataset.price);
+
+            // Verificar si el item ya está en el pedido
+            if (orderItems.has(name)) {
+                // Si existe, solo aumenta la cantidad
+                orderItems.get(name).quantity += 1;
+            } else {
+                // Si es nuevo, lo agrega al Map
+                orderItems.set(name, {
+                    name: name,
+                    price: price,
+                    quantity: 1
+                });
+            }
+            
+            // Actualizar la vista del pedido
+            updateOrderDisplay();
+        }
+
+        // Función para limpiar el pedido
+        function clearOrder() {
+            orderItems.clear(); // Vacía el Map
+            updateOrderDisplay(); // Actualiza la vista (que lo ocultará)
+        }
+
+        // Función para simular la finalización del pedido
+        function placeOrder() {
+            if (orderItems.size === 0) {
+                alert("¡Miau! Primero debes agregar algo a tu pedido.");
+                return;
+            }
+            
+            alert(`¡Pedido simulado! 🌮\n\nTotal: $${currentOrderTotal.toFixed(2)}\n\n¡Gracias por tu orden! Un repartidor Michi ya va en camino con tus tacos.`);
+            
+            // Limpiar el pedido después de simularlo
+            clearOrder();
+        }
+
+        // --- ASIGNACIÓN DE EVENTOS (PEDIDOS) ---
+        orderButtons.forEach(button => {
+            button.addEventListener('click', handleOrderClick);
+        });
+        placeOrderButton.addEventListener('click', placeOrder);
+        clearOrderButton.addEventListener('click', clearOrder);
+
+
+        // ===================================
+        // --- LÓGICA DEL CHATBOT (MEJORADA CON TUS REGLAS) ---
+        // ===================================
+
+        function toggleChat() {
+            chatPopupWindow.classList.toggle('open');
+        }
+
+        function addMessageToChat(message, sender) {
+            const msgDiv = document.createElement('div');
+            msgDiv.classList.add('msg');
+            msgDiv.classList.add(sender === 'user' ? 'msg-user' : 'msg-bot');
+            msgDiv.textContent = message;
+            chatMessagesArea.appendChild(msgDiv);
+            chatMessagesArea.scrollTop = chatMessagesArea.scrollHeight;
+        }
+
+        // Normaliza el texto: quita acentos y lo pone en minúsculas
+        function normalizeText(text) {
+            return text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        }
+
+        // Lógica de respuestas mejorada y sin acentos
+        function handleBotResponse(userMessage) {
+            let botMessage = "";
+            const normalizedMessage = normalizeText(userMessage);
+
+            // 1. Duda sobre pedido existente
+            if (normalizedMessage.includes('pedido') || normalizedMessage.includes('orden')) {
+                
+                botMessage = "¡Miau! Para dudas especificas sobre un pedido (estado, demora, etc.), por favor llama directamente a nuestra linea de soporte: (55) 1234-5678. ¡Asi te atenderemos mas rapido! 😺";
+
+            // 2. Duda sobre horario
+            } else if (normalizedMessage.includes('horario') || normalizedMessage.includes('abren') || normalizedMessage.includes('cierran')) {
+                
+                botMessage = "¡Claro! Nuestros horarios son de Lunes a Domingo, de 1:00pm a 2:00am. ¡Te esperamos!";
+            
+            // 3. Duda sobre telefono
+            } else if (normalizedMessage.includes('telefono') || normalizedMessage.includes('numero') || normalizedMessage.includes('llamar')) {
+                
+                botMessage = "Nuestro numero de telefono es (55) 1234-5678. ¡Llamanos!";
+            
+            // 4. Duda sobre envio a domicilio (NUEVA REGLA)
+            } else if (normalizedMessage.includes('envio') || normalizedMessage.includes('domicilio') || normalizedMessage.includes('reparten') || normalizedMessage.includes('llevan')) {
+                
+                botMessage = "¡Si! Hacemos envios a domicilio. Ojo: nuestra zona de reparto es de maximo 4 kilometros a la redonda.";
+            
+            // 5. Duda sobre precios o menu
+            } else if (normalizedMessage.includes('precio') || normalizedMessage.includes('cuanto cuesta') || normalizedMessage.includes('menu') || normalizedMessage.includes('tacos')) {
+                
+                botMessage = "Puedes ver el precio de cada taco, queso y agua en nuestra seccion 'Menu'. Por ejemplo, el Taco al Pastor cuesta $20.00, el Queso Michi $120.00 y el Agua de Horchata $40.00.";
+
+            // 6. Duda sobre promocion
+            } else if (normalizedMessage.includes('promocion') || normalizedMessage.includes('oferta')) {
+                
+                botMessage = "¡Miau! La promocion del mes esta al inicio de la pagina. ¡Echale un ojo! Actualmente es Jueves de 2x1 en Pastor.";
+
+            // 7. Saludos
+            } else if (normalizedMessage.includes('hola') || normalizedMessage.includes('buenos dias')) {
+                
+                botMessage = "¡Hola de nuevo! ¿Tienes dudas sobre el menu, los horarios o alguna promocion?";
+
+            // 8. Despedidas
+            } else if (normalizedMessage.includes('gracias')) {
+                
+                botMessage = "¡De nada! Estamos para servirte. 🌮";
+
+            // 9. Respuesta por defecto
+            } else {
+                
+                botMessage = "Mmm, no estoy seguro de entender eso. Puedo darte informacion sobre nuestro menu, horario, telefono y envios.";
+            }
+
+            // Simular un retraso (como si el bot estuviera "pensando")
+            setTimeout(() => {
+                addMessageToChat(botMessage, 'bot');
+            }, 1000); // 1 segundo de espera
+        }
+
+        function handleChatSubmit(event) {
+            event.preventDefault(); 
+            const userMessage = chatInput.value.trim();
+            if (userMessage === "") return;
+            
+            addMessageToChat(userMessage, 'user');
+            chatInput.value = "";
+            handleBotResponse(userMessage);
+        }
+
+        // --- ASIGNACIÓN DE EVENTOS (CHATBOT) ---
+        chatToggleButton.addEventListener('click', toggleChat);
+        chatCloseButton.addEventListener('click', toggleChat);
+        chatForm.addEventListener('submit', handleChatSubmit);
+
+    </script>
+
+</body>
+</html>
